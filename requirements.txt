@@ -1,0 +1,14 @@
+livekit-agents[groq,silero,openai]==1.5.0
+groq
+transformers
+torch
+scipy
+numpy
+fastapi
+uvicorn
+python-multipart
+soundfile
+beautifulsoup4
+requests
+python-dotenv
+livekit-api
